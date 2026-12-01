@@ -1,0 +1,19 @@
+ALÉM DAS DIFERENÇAS — SITE EDUCATIVO
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta.
+3. Clique duas vezes em index.html para abrir no navegador.
+
+Arquivos:
+- index.html: página inicial
+- visual.html: deficiência visual
+- tdah.html: TDAH
+- inclusao.html: inclusão e acessibilidade
+- sobre.html: sobre e contato
+- style.css: estilos e layout responsivo
+- script.js: menu e ferramentas de acessibilidade
+
+Observações:
+- O formulário de contato é demonstrativo e não envia mensagens para um servidor.
+- Os textos são introdutórios e não substituem orientação profissional.
+- As páginas incluem navegação por teclado, link para pular ao conteúdo, controles de tamanho de texto e alto contraste.
